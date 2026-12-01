@@ -391,6 +391,10 @@
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
+    "Certificate Practice & Policy Statement": [
+      "https://dvv.fi/documents/16079645/220294811/CPS+and+CP+Service+Certificates+Server+G3+eIDAS+v.1.9.pdf"
+    ],
+    "CP/CPS Effective Date": "2026.10.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "True",
     "TLS EV Capable": "False",
@@ -545,6 +549,10 @@
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
+    "Certificate Practice & Policy Statement": [
+      "https://dvv.fi/documents/16079645/220294811/CPS+and+CP+Service+Certificates+Server+G3+eIDAS+v.1.9.pdf"
+    ],
+    "CP/CPS Effective Date": "2026.10.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "True",
     "TLS EV Capable": "False",
@@ -641,6 +649,10 @@
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
+    "Certificate Practice & Policy Statement": [
+      "https://dvv.fi/documents/16079645/220294811/CPS+and+CP+Service+Certificates+Server+G3+eIDAS+v.1.9.pdf"
+    ],
+    "CP/CPS Effective Date": "2026.10.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "True",
     "TLS EV Capable": "False",
