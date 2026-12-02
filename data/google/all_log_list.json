@@ -2736,6 +2736,14 @@
           }
         }
       ]
+    },
+    {
+      "name": "SSL.com",
+      "email": [
+        "ctlogs@ssl.com"
+      ],
+      "logs": [],
+      "tiled_logs": []
     }
   ]
 }
