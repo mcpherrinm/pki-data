@@ -683,9 +683,10 @@
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
       "https://www.izenpe.eus/contenidos/informacion/cps_ssl/en_def/adjuntos/cp_cps_3.1.pdf",
-      "https://www.izenpe.eus/contenidos/informacion/cps_ssl/en_def/adjuntos/cp_cps_3.2.pdf"
+      "https://www.izenpe.eus/contenidos/informacion/cps_ssl/en_def/adjuntos/cp_cps_3.2.pdf",
+      "https://www.izenpe.eus/contenidos/informacion/cps_ssl/en_def/adjuntos/cp_cps_3.3.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.30",
+    "CP/CPS Effective Date": "2026.11.30",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://test-ev-qualified.izenpe.eus",
     "Test Website URL - Expired": "https://test-expired-ev.izenpe.eus",

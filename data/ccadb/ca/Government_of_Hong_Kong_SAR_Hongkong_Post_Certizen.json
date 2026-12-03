@@ -788,11 +788,11 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.ecert.gov.hk/product/cps/ecert/img/cps_en67.pdf",
-      "https://www.ecert.gov.hk/product/cps/ecert/img/cps_smime_en2.pdf",
-      "https://www.ecert.gov.hk/product/cps/gcert/img/gcert_cps_en16.pdf"
+      "https://www.ecert.gov.hk/product/cps/ecert/img/cps_en68.pdf",
+      "https://www.ecert.gov.hk/product/cps/ecert/img/cps_smime_en3.pdf",
+      "https://www.ecert.gov.hk/product/cps/gcert/img/gcert_cps_en17.pdf"
     ],
-    "CP/CPS Effective Date": "2026.11.25",
+    "CP/CPS Effective Date": "2026.12.01",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
