@@ -1,6 +1,6 @@
 {
   "total_ca_owners": 182,
-  "total_records": 10438,
+  "total_records": 10445,
   "ca_owners": [
     {
       "ca_owner": "A-Trust",
@@ -690,7 +690,7 @@
     },
     {
       "ca_owner": "DigiCert",
-      "record_count": 2673,
+      "record_count": 2674,
       "countries": [
         "United States of America"
       ],
@@ -698,7 +698,7 @@
         "trusted_roots": 9,
         "partially_trusted_roots": 29,
         "untrusted_roots": 74,
-        "intermediates": 2561
+        "intermediates": 2562
       },
       "output_filename": "DigiCert.json"
     },
@@ -2048,7 +2048,7 @@
     },
     {
       "ca_owner": "Sectigo",
-      "record_count": 1551,
+      "record_count": 1557,
       "countries": [
         "United Kingdom"
       ],
@@ -2056,7 +2056,7 @@
         "trusted_roots": 6,
         "partially_trusted_roots": 20,
         "untrusted_roots": 12,
-        "intermediates": 1513
+        "intermediates": 1519
       },
       "output_filename": "Sectigo.json"
     },
