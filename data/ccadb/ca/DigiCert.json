@@ -79494,10 +79494,12 @@
       "http://crl3.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-2.crl",
       "http://crl3.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-3.crl",
       "http://crl3.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-4.crl",
+      "http://crl3.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-5.crl",
       "http://crl4.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-1.crl",
       "http://crl4.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-2.crl",
       "http://crl4.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-3.crl",
-      "http://crl4.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-4.crl"
+      "http://crl4.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-4.crl",
+      "http://crl4.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-5.crl"
     ],
     "Auditor": "BDO International Limited",
     "Audits Same as Parent": "true",
@@ -85248,11 +85250,13 @@
       "http://crl3.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-2.crl",
       "http://crl3.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-3.crl",
       "http://crl3.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-4.crl",
+      "http://crl3.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-5.crl",
       "http://crl3.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-1.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-2.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-3.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-4.crl",
+      "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-5.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1.crl"
     ],
     "Auditor": "BDO International Limited",
