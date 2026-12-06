@@ -281,7 +281,7 @@
     "Certificate Record Type": "Intermediate Certificate",
     "Apple Status": "Not Trusted",
     "Chrome Status": "Not Trusted",
-    "Microsoft Status": "Trusted",
+    "Microsoft Status": "Not Trusted",
     "Mozilla Status": "Not Trusted",
     "Status of Root Cert": "Apple: Not Included; Google Chrome: Not Included; Microsoft: Included; Mozilla: Not Included",
     "Revocation Status": "Not Revoked",
@@ -292,7 +292,6 @@
     "Authority Key Identifier": "ddg3MwTzndDrHQqP5+YmzNBNKyo=",
     "Subject Key Identifier": "IBFxGMoLkuS2xMmx2kE4wdQzeYE=",
     "Technically Constrained": "false",
-    "Derived Trust Bits": "Client Authentication;Document Signing;Secure Email",
     "Full CRL Issued By This CA": "http://scrldp1.ica.cz/pca16_ecc.crl",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "true",
@@ -302,7 +301,7 @@
     "TLS Capable": "False",
     "TLS EV Capable": "False",
     "Code Signing Capable": "False",
-    "S/MIME Capable": "True",
+    "S/MIME Capable": "False",
     "Country": "Czech Republic"
   },
   {
