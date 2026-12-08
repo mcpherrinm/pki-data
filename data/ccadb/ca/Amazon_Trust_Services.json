@@ -6929,7 +6929,8 @@
       "http://crl.r3001.amazontrust.com/e3s20/4RaqO9VbAgo.crl",
       "http://crl.r3001.amazontrust.com/e3s20/6BMVbofEbwr.crl",
       "http://crl.r3001.amazontrust.com/e3s20/GpquM2hGzFi.crl",
-      "http://crl.r3001.amazontrust.com/e3s20/9aZplripuiQ.crl"
+      "http://crl.r3001.amazontrust.com/e3s20/9aZplripuiQ.crl",
+      "http://crl.r3001.amazontrust.com/e3s20/GcwPfKEl2WY.crl"
     ],
     "Auditor": "BDO International Limited",
     "Audits Same as Parent": "true",
