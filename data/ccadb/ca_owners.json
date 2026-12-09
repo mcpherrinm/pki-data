@@ -1,6 +1,6 @@
 {
   "total_ca_owners": 182,
-  "total_records": 10448,
+  "total_records": 10465,
   "ca_owners": [
     {
       "ca_owner": "A-Trust",
@@ -1852,7 +1852,7 @@
     },
     {
       "ca_owner": "OISTE",
-      "record_count": 46,
+      "record_count": 49,
       "countries": [
         "Switzerland"
       ],
@@ -1860,7 +1860,7 @@
         "trusted_roots": 2,
         "partially_trusted_roots": 5,
         "untrusted_roots": 0,
-        "intermediates": 39
+        "intermediates": 42
       },
       "output_filename": "OISTE.json"
     },
@@ -2048,7 +2048,7 @@
     },
     {
       "ca_owner": "Sectigo",
-      "record_count": 1557,
+      "record_count": 1571,
       "countries": [
         "United Kingdom"
       ],
@@ -2056,7 +2056,7 @@
         "trusted_roots": 6,
         "partially_trusted_roots": 20,
         "untrusted_roots": 12,
-        "intermediates": 1519
+        "intermediates": 1533
       },
       "output_filename": "Sectigo.json"
     },
