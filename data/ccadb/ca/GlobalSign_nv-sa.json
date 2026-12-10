@@ -20026,6 +20026,41 @@
   },
   {
     "CA Owner": "GlobalSign nv-sa",
+    "Salesforce Record ID": "A013574",
+    "Certificate Name": "Banco Votorantim SA AR3 EV TLS CA 2026",
+    "Parent Salesforce Record ID": "A000150",
+    "Parent Certificate Name": "GlobalSign",
+    "Certificate Record Type": "Intermediate Certificate",
+    "Apple Status": "Trusted",
+    "Chrome Status": "Trusted",
+    "Microsoft Status": "Trusted",
+    "Mozilla Status": "Trusted",
+    "Status of Root Cert": "Apple: Included; Google Chrome: Included; Microsoft: Included; Mozilla: Included",
+    "Revocation Status": "Not Revoked",
+    "SHA-256 Fingerprint": "6294366673D37B69AF16067E63B9BB6C05894276F9E099449CB5623CE1A54989",
+    "Parent SHA-256 Fingerprint": "CBB522D7B7F127AD6A0113865BDF1CD4102E7D0759AF635A7CF4720DC963C53B",
+    "Valid From (GMT)": "2026.12.09",
+    "Valid To (GMT)": "2029.03.18",
+    "Authority Key Identifier": "j/BLf6guRSSuTVD6Y5qL3uLdG7w=",
+    "Subject Key Identifier": "w6NfsgSGPneA9J8AfQSgp+JGXzY=",
+    "Technically Constrained": "false",
+    "Derived Trust Bits": "Client Authentication;Server Authentication",
+    "JSON Array of Partitioned CRLs": [
+      ""
+    ],
+    "Audits Same as Parent": "true",
+    "CP Same as Parent": "false",
+    "CPS Same as Parent": "false",
+    "CP/CPS Same as Parent": "true",
+    "MD/AsciiDoc CP/CPS Same as Parent": "false",
+    "TLS Capable": "True",
+    "TLS EV Capable": "True",
+    "Code Signing Capable": "False",
+    "S/MIME Capable": "False",
+    "Country": "Belgium"
+  },
+  {
+    "CA Owner": "GlobalSign nv-sa",
     "Salesforce Record ID": "A011048",
     "Certificate Name": "SWIFT Atlas R3 SMIME CA 2022",
     "Parent Salesforce Record ID": "A000150",
@@ -22398,9 +22433,7 @@
     "Subject Key Identifier": "xz3aIEDRLoDYcgRwvLwrObTaMII=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "JSON Array of Partitioned CRLs": [
-      ""
-    ],
+    "Full CRL Issued By This CA": "http://crl.globalsign.com/ca/gsatlase46dvtlsca2027h1.crl",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
@@ -22433,9 +22466,7 @@
     "Subject Key Identifier": "u7bAaEizYD6Z6CNeWScQFTZMJJM=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "JSON Array of Partitioned CRLs": [
-      ""
-    ],
+    "Full CRL Issued By This CA": "http://crl.globalsign.com/ca/gsatlase46evtlsca2027h1.crl",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
@@ -22468,9 +22499,7 @@
     "Subject Key Identifier": "U9G+cEs3ASLkWfRiZvnXrGWNZd8=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "JSON Array of Partitioned CRLs": [
-      ""
-    ],
+    "Full CRL Issued By This CA": "http://crl.globalsign.com/ca/gsatlase46ovtlsca2027h1.crl",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
@@ -22503,9 +22532,7 @@
     "Subject Key Identifier": "UBZA4llxolWBnZXpbPZOxJmTq6c=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "JSON Array of Partitioned CRLs": [
-      ""
-    ],
+    "Full CRL Issued By This CA": "http://crl.globalsign.com/ca/gsatlasr46ovtlsca2027h1.crl",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
@@ -22538,9 +22565,7 @@
     "Subject Key Identifier": "z4RmCyiWPgMVo/hFfBKvPmSD6T0=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "JSON Array of Partitioned CRLs": [
-      ""
-    ],
+    "Full CRL Issued By This CA": "http://crl.globalsign.com/ca/gsatlasr46dvtlsca2027h1.crl",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
@@ -22573,9 +22598,7 @@
     "Subject Key Identifier": "VapPjelSdRPU7tBdx+mrM4fZ3Ko=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "JSON Array of Partitioned CRLs": [
-      ""
-    ],
+    "Full CRL Issued By This CA": "http://crl.globalsign.com/ca/gsatlasr46evtlsca2027h1.crl",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
@@ -25214,9 +25237,7 @@
     "Subject Key Identifier": "yoz453W7hRDfCdbs8dKNz4yo3Ak=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "JSON Array of Partitioned CRLs": [
-      ""
-    ],
+    "Full CRL Issued By This CA": "http://crl.globalsign.com/ca/gsatlaseccr5evtlsca2026.crl",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
