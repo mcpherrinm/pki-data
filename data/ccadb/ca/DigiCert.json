@@ -62233,6 +62233,7 @@
       "http://cdp.geotrust.com/GeoTrustTLSRSACAG1-4.crl",
       "http://cdp.geotrust.com/GeoTrustTLSRSACAG1-5.crl",
       "http://cdp.geotrust.com/GeoTrustTLSRSACAG1-6.crl",
+      "http://cdp.geotrust.com/GeoTrustTLSRSACAG1-7.crl",
       "http://cdp.geotrust.com/GeoTrustTLSRSACAG1.crl"
     ],
     "Auditor": "BDO International Limited",
@@ -67109,7 +67110,10 @@
     "Authority Key Identifier": "UTMc7TZArxfTJc1paPKvTiM+s0E=",
     "Subject Key Identifier": "DlINS+xiZkXd4HXsHEsBED63RSo=",
     "Technically Constrained": "false",
-    "Full CRL Issued By This CA": "http://crl3.digicert.com/DigiCertHighAssuranceCA-3c.crl",
+    "JSON Array of Partitioned CRLs": [
+      "http://crl3.digicert.com/DigiCertHighAssuranceCA-3c.crl",
+      "http://crl4.digicert.com/DigiCertHighAssuranceCA-3c.crl"
+    ],
     "Auditor": "BDO International Limited",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
@@ -69237,7 +69241,10 @@
     "Authority Key Identifier": "xWXWH5rB227IatpQJpfnQ/lg7wQ=",
     "Subject Key Identifier": "OwRkxSG8XV6P8IRcgTvkFAuuQbs=",
     "Technically Constrained": "false",
-    "Full CRL Issued By This CA": "http://crl3.digicert.com/DigiCertG6TLSECCP384SHA3842026CA1.crl",
+    "JSON Array of Partitioned CRLs": [
+      "http://crl3.digicert.com/DigiCertG6TLSECCP384SHA3842026CA1.crl",
+      "http://crl4.digicert.com/DigiCertG6TLSECCP384SHA3842026CA1.crl"
+    ],
     "Auditor": "BDO International Limited",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
@@ -69270,7 +69277,10 @@
     "Authority Key Identifier": "X6S01ARqhuiOQQEwVrAtH38OmNE=",
     "Subject Key Identifier": "yb4L9SDeCFDR4J2eSAhAOMfXxE4=",
     "Technically Constrained": "false",
-    "Full CRL Issued By This CA": "http://crl3.digicert.com/DigiCertG6TLSRSA4096SHA3842026CA1.crl",
+    "JSON Array of Partitioned CRLs": [
+      "http://crl3.digicert.com/DigiCertG6TLSRSA4096SHA3842026CA1.crl",
+      "http://crl4.digicert.com/DigiCertG6TLSRSA4096SHA3842026CA1.crl"
+    ],
     "Auditor": "BDO International Limited",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
@@ -79069,6 +79079,7 @@
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-30.crl",
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-31.crl",
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-32.crl",
+      "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-33.crl",
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-4.crl",
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-5.crl",
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-6.crl",
@@ -79099,6 +79110,7 @@
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-30.crl",
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-31.crl",
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-32.crl",
+      "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-33.crl",
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-4.crl",
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-5.crl",
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-6.crl",
@@ -85257,12 +85269,14 @@
       "http://crl3.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-3.crl",
       "http://crl3.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-4.crl",
       "http://crl3.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-5.crl",
+      "http://crl3.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-6.crl",
       "http://crl3.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-1.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-2.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-3.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-4.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-5.crl",
+      "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1-6.crl",
       "http://crl4.digicert.com/EncryptionEverywhereG5TLSRSA4096SHA3842022CA1.crl"
     ],
     "Auditor": "BDO International Limited",
@@ -91489,7 +91503,10 @@
     "Subject Key Identifier": "0oqzKulkILQQumpa3YvD+58X9m4=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Client Authentication;Secure Email",
-    "Full CRL Issued By This CA": "http://crl3.digicert.com/DigiCertKMSSolutionsGCC-HEmailCA-G2.crl",
+    "JSON Array of Partitioned CRLs": [
+      "http://crl3.digicert.com/DigiCertKMSSolutionsGCC-HEmailCA-G2.crl",
+      "http://crl4.digicert.com/DigiCertKMSSolutionsGCC-HEmailCA-G2.crl"
+    ],
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
@@ -92119,7 +92136,10 @@
     "Subject Key Identifier": "0sOOXpDzjeWjvuLPldCGB7SR3yg=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "Full CRL Issued By This CA": "http://crl3.digicert.com/VerokeyHighAssuranceVerifiedBusinessG3.crl",
+    "JSON Array of Partitioned CRLs": [
+      "http://crl3.digicert.com/VerokeyHighAssuranceVerifiedBusinessG3.crl",
+      "http://crl4.digicert.com/VerokeyHighAssuranceVerifiedBusinessG3.crl"
+    ],
     "Auditor": "BDO International Limited",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
@@ -92659,7 +92679,10 @@
     "Authority Key Identifier": "7NfjgtJxXWRM3y5nP+e6mK4cD08=",
     "Subject Key Identifier": "dNyweNgwFNRJBy+8ecUnVz2wYp8=",
     "Technically Constrained": "false",
-    "Full CRL Issued By This CA": "http://crl3.digicert.com/DigiCertTrustedG4MultiDocSigningRSA4096SHA3842026CA1.crl",
+    "JSON Array of Partitioned CRLs": [
+      "http://crl3.digicert.com/DigiCertTrustedG4MultiDocSigningRSA4096SHA3842026CA1.crl",
+      "http://crl4.digicert.com/DigiCertTrustedG4MultiDocSigningRSA4096SHA3842026CA1.crl"
+    ],
     "Auditor": "BDO International Limited",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
