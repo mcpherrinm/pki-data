@@ -1829,9 +1829,7 @@
     "Subject Key Identifier": "OcNFhY/HNCIlp8cK6lGD+z7wcdk=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "JSON Array of Partitioned CRLs": [
-      "http://e384-dvtlsca2026-crl.e-szigno.hu/e384-dvtlsca2026.crl"
-    ],
+    "Full CRL Issued By This CA": "http://e384-ovtlsca2026-crl.e-szigno.hu/e384-ovtlsca2026.crl",
     "Auditor": "Hunguard",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
@@ -1865,7 +1863,7 @@
     "Subject Key Identifier": "qxEa9TTBi4jD33QRoszRh04iAwY=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "Full CRL Issued By This CA": "http://e384-qtlsca2026-crl.e-szigno.hu/e384-qtlsca2026.crl",
+    "Full CRL Issued By This CA": "http://e384-dvtlsca2026-crl.e-szigno.hu/e384-dvtlsca2026.crl",
     "Auditor": "Hunguard",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",

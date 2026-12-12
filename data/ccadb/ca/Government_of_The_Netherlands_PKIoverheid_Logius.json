@@ -3311,9 +3311,10 @@
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
       "https://cps.ca.pkidefensie.nl/cps-mindef.pdf",
+      "https://cps.ca.pkidefensie.nl/cps-mindef.pdf",
       "https://cps.ca.pkidefensie.nl/cps-mindef.pdf"
     ],
-    "CPS Effective Date": "2026.02.27",
+    "CPS Effective Date": "2026.12.01",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
@@ -3875,9 +3876,9 @@
     "CP Effective Date": "2026.07.01",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
-      "https://certificaat.kpn.com/files/CPS/KPN_PKIoverheid_CPS_v5.17.pdf"
+      "https://certificaat.kpn.com/files/CPS/KPN_PKIoverheid_CPS_v5.18.pdf"
     ],
-    "CPS Effective Date": "2026.10.19",
+    "CPS Effective Date": "2026.12.08",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
@@ -4767,9 +4768,9 @@
     "CP Effective Date": "2026.07.01",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
-      "https://certificaat.kpn.com/files/CPS/KPN_PKIoverheid_CPS_v5.17.pdf"
+      "https://certificaat.kpn.com/files/CPS/KPN_PKIoverheid_CPS_v5.18.pdf"
     ],
-    "CPS Effective Date": "2026.10.19",
+    "CPS Effective Date": "2026.12.08",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
