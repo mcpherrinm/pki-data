@@ -2762,21 +2762,27 @@
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
       "https://repository.swisssign.com/SwissSign_CPS_SMIME.pdf",
+      "https://repository.swisssign.com/SwissSign_CPS_SMIME.pdf",
+      "https://repository.swisssign.com/SwissSign_CPS_TLS.pdf",
       "https://repository.swisssign.com/SwissSign_CPS_TLS.pdf"
     ],
-    "CPS Effective Date": "2026.08.31",
+    "CPS Effective Date": "2026.12.11",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
       "https://repository.swisssign.com/SwissSign_CPCPS_SMIME.pdf",
+      "https://repository.swisssign.com/SwissSign_CPCPS_SMIME.pdf",
+      "https://repository.swisssign.com/SwissSign_CPCPS_TLS.pdf",
       "https://repository.swisssign.com/SwissSign_CPCPS_TLS.pdf"
     ],
-    "CP/CPS Effective Date": "2026.08.31",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS URL": [
       "https://repository.swisssign.com/SwissSign_CPCPS_SMIME.md",
+      "https://repository.swisssign.com/SwissSign_CPCPS_SMIME.md",
+      "https://repository.swisssign.com/SwissSign_CPCPS_TLS.md",
       "https://repository.swisssign.com/SwissSign_CPCPS_TLS.md"
     ],
-    "MD/AsciiDoc CP/CPS Effective Date": "2026.08.31",
+    "MD/AsciiDoc CP/CPS Effective Date": "2026.12.11",
     "Test Website URL - Valid": "https://ev-rsa-tls-2022-valid-cert-demo.swisssign.com",
     "Test Website URL - Expired": "https://ev-rsa-tls-2022-expired-cert-demo.swisssign.com",
     "Test Website URL - Revoked": "https://ev-rsa-tls-2022-revoked-cert-demo.swisssign.com",
@@ -3112,19 +3118,22 @@
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
+      "https://repository.swisssign.com/SwissSign_CPS_TLS.pdf",
       "https://repository.swisssign.com/SwissSign_CPS_TLS.pdf"
     ],
-    "CPS Effective Date": "2026.08.24",
+    "CPS Effective Date": "2026.12.11",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
+      "https://repository.swisssign.com/SwissSign_CPCPS_TLS.pdf",
       "https://repository.swisssign.com/SwissSign_CPCPS_TLS.pdf"
     ],
-    "CP/CPS Effective Date": "2026.08.24",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS URL": [
+      "https://repository.swisssign.com/SwissSign_CPCPS_TLS.md",
       "https://repository.swisssign.com/SwissSign_CPCPS_TLS.md"
     ],
-    "MD/AsciiDoc CP/CPS Effective Date": "2026.08.24",
+    "MD/AsciiDoc CP/CPS Effective Date": "2026.12.11",
     "Test Website URL - Valid": "https://ev-rsa-tls-2022-1-valid-cert-demo.swisssign.com/",
     "Test Website URL - Expired": "https://ev-rsa-tls-2022-1-expired-cert-demo.swisssign.com/",
     "Test Website URL - Revoked": "https://ev-rsa-tls-2022-1-revoked-cert-demo.swisssign.com/",
@@ -3216,19 +3225,22 @@
     "Certificate Practice Statement (CPS) URL": [
       "https://repository.swisssign.com/SwissSign_CPS_SMIME.pdf",
       "https://repository.swisssign.com/SwissSign_CPS_SMIME.pdf",
+      "https://repository.swisssign.com/SwissSign_CPS_SMIME.pdf",
       "https://repository.swisssign.com/SwissSign_CPS_SMIME.pdf"
     ],
-    "CPS Effective Date": "2026.08.31",
+    "CPS Effective Date": "2026.12.11",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
+      "https://repository.swisssign.com/SwissSign_CPCPS_SMIME.pdf",
       "https://repository.swisssign.com/SwissSign_CPCPS_SMIME.pdf"
     ],
-    "CP/CPS Effective Date": "2026.08.31",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS URL": [
+      "https://repository.swisssign.com/SwissSign_CPCPS_SMIME.md",
       "https://repository.swisssign.com/SwissSign_CPCPS_SMIME.md"
     ],
-    "MD/AsciiDoc CP/CPS Effective Date": "2026.08.31",
+    "MD/AsciiDoc CP/CPS Effective Date": "2026.12.11",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
     "Code Signing Capable": "False",

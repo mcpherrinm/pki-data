@@ -17609,9 +17609,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://valid.r1.roots.globalsign.com",
     "Test Website URL - Expired": "https://expired.r1.roots.globalsign.com",
@@ -20959,9 +20960,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://valid.r3.roots.globalsign.com",
     "Test Website URL - Expired": "https://expired.r3.roots.globalsign.com",
@@ -25840,9 +25842,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://valid.r6.roots.globalsign.com/",
     "Test Website URL - Expired": "https://expired.r6.roots.globalsign.com/",
@@ -26995,9 +26998,10 @@
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
       "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf",
       "https://www.globalsign.com/en/repository/GlobalSign-eIDAS-CPCPS-v1.1.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://valid.r5.roots.globalsign.com",
     "Test Website URL - Expired": "https://expired.r5.roots.globalsign.com",
@@ -27322,9 +27326,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -27379,9 +27384,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -27702,9 +27708,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -27838,9 +27845,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -27905,9 +27913,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -27973,9 +27982,10 @@
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
       "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf",
       "https://www.globalsign.com/en/repository/GlobalSign-eIDAS-CPCPS-v1.1.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -28040,9 +28050,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -28108,9 +28119,10 @@
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
       "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf",
       "https://www.globalsign.com/en/repository/GlobalSign-eIDAS-CPCPS-v1.1.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -28175,9 +28187,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -28242,9 +28255,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -28309,9 +28323,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -28377,9 +28392,10 @@
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
       "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf",
       "https://www.globalsign.com/en/repository/GlobalSign-eIDAS-CPCPS-v1.1.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -28444,9 +28460,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://valid.r46.roots.globalsign.com",
     "Test Website URL - Expired": "https://expired.r46.roots.globalsign.com",
@@ -28515,9 +28532,10 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf"
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://valid.e46.roots.globalsign.com",
     "Test Website URL - Expired": "https://expired.e46.roots.globalsign.com",
@@ -28587,9 +28605,10 @@
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
       "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.1.pdf",
+      "https://www.globalsign.com/en/repository/GlobalSign-Generic-CPCPS-v1.2.pdf",
       "https://www.globalsign.com/en/repository/GlobalSign-eIDAS-CPCPS-v1.1.pdf"
     ],
-    "CP/CPS Effective Date": "2026.06.15",
+    "CP/CPS Effective Date": "2026.12.11",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
