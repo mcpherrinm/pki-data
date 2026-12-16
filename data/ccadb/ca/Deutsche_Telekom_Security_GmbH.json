@@ -24805,14 +24805,14 @@
     "CA Document Repository": "https://www.pki.dfn.de/policies/informationen/",
     "CP Same as Parent": "false",
     "Certificate Policy (CP) URL": [
-      "https://doku.tid.dfn.de/_media/de:dfnpki:doc:archiv:dfn-pki_cp_v17.pdf"
+      "https://doku.tid.dfn.de/_media/de:dfnpki:doc:archiv:dfn-pki_cp_v18-en.pdf"
     ],
-    "CP Effective Date": "2026.09.18",
+    "CP Effective Date": "2026.12.16",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
-      "https://doku.tid.dfn.de/_media/de:dfnpki:doc:archiv:dfn-pki_cps_v17.pdf"
+      "https://doku.tid.dfn.de/_media/de:dfnpki:doc:archiv:dfn-pki_cps_v18-en.pdf"
     ],
-    "CPS Effective Date": "2026.09.18",
+    "CPS Effective Date": "2026.12.16",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "True",
@@ -25504,6 +25504,42 @@
     "Technically Constrained": "false",
     "Derived Trust Bits": "Client Authentication;Secure Email",
     "Full CRL Issued By This CA": "http://tssmer21.crl.telesec.de/rl/Telekom_Security_SMIME_ECC_Root_2021.crl",
+    "Auditor": "TÜV NORD CERT GmbH",
+    "Audits Same as Parent": "true",
+    "CP Same as Parent": "true",
+    "CPS Same as Parent": "true",
+    "CP/CPS Same as Parent": "false",
+    "MD/AsciiDoc CP/CPS Same as Parent": "false",
+    "TLS Capable": "False",
+    "TLS EV Capable": "False",
+    "Code Signing Capable": "False",
+    "S/MIME Capable": "True",
+    "Country": "Germany"
+  },
+  {
+    "CA Owner": "Deutsche Telekom Security GmbH",
+    "Salesforce Record ID": "A013592",
+    "Certificate Name": "Deutsche Telekom AG SMIME RSA CA 26",
+    "Parent Salesforce Record ID": "A000220",
+    "Parent Certificate Name": "T-TeleSec GlobalRoot Class 2",
+    "Certificate Record Type": "Intermediate Certificate",
+    "Apple Status": "Trusted",
+    "Chrome Status": "Not Trusted",
+    "Microsoft Status": "Trusted",
+    "Mozilla Status": "Trusted",
+    "Status of Root Cert": "Apple: Included; Google Chrome: Included; Microsoft: Included; Mozilla: Included",
+    "Revocation Status": "Not Revoked",
+    "SHA-256 Fingerprint": "83DA931146FC5108827CCBA880F36C1308EB50CD72C8B65918B7930A12E1EBB4",
+    "Parent SHA-256 Fingerprint": "91E2F5788D5810EBA7BA58737DE1548A8ECACD014598BC0B143E041B17052552",
+    "Valid From (GMT)": "2026.12.15",
+    "Valid To (GMT)": "2033.09.30",
+    "Authority Key Identifier": "v1kgNgB5oKAia4zV8mHSuCzLgko=",
+    "Subject Key Identifier": "4iyNLqW2Gfyx0uPNF/2bR8YNBPo=",
+    "Technically Constrained": "false",
+    "Derived Trust Bits": "Secure Email",
+    "JSON Array of Partitioned CRLs": [
+      ""
+    ],
     "Auditor": "TÜV NORD CERT GmbH",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "true",

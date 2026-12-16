@@ -139,9 +139,9 @@
     "CP Effective Date": "2026.10.08",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
-      "https://ca-repository.desc.gov.ae/Repository/source/cps/DubaiPKI-CorporateCA-CertificationPracticeStatement_v2.5.pdf"
+      "https://ca-repository.desc.gov.ae/Repository/source/cps/DubaiPKI-CorporateCA-CertificationPracticeStatement_v2.5.1.pdf"
     ],
-    "CPS Effective Date": "2026.10.08",
+    "CPS Effective Date": "2026.12.01",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
@@ -429,9 +429,9 @@
     "CP Effective Date": "2026.10.08",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
-      "https://ca-repository.desc.gov.ae/Repository/source/cps/DubaiPKI-CorporateCA-CertificationPracticeStatement_v2.5.pdf"
+      "https://ca-repository.desc.gov.ae/Repository/source/cps/DubaiPKI-CorporateCA-CertificationPracticeStatement_v2.5.1.pdf"
     ],
-    "CPS Effective Date": "2026.10.08",
+    "CPS Effective Date": "2026.12.01",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
