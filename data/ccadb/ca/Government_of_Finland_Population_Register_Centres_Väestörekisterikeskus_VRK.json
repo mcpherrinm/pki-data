@@ -375,6 +375,9 @@
     "Subject Key Identifier": "5PHqPKZH35lG08JhTum03DeUHEg=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
+    "JSON Array of Partitioned CRLs": [
+      ""
+    ],
     "Auditor": "QMSCERT",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
@@ -413,6 +416,9 @@
     "Subject Key Identifier": "u+VOYcdDmQXRE3uEJQRmT0w/EpY=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
+    "JSON Array of Partitioned CRLs": [
+      ""
+    ],
     "Auditor": "QMSCERT",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
@@ -549,6 +555,9 @@
     "Subject Key Identifier": "ItlMUa7g1yhjhbvOy3K2VfZ3c3I=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
+    "JSON Array of Partitioned CRLs": [
+      ""
+    ],
     "Auditor": "QMSCERT",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
@@ -685,6 +694,9 @@
     "Subject Key Identifier": "IXdSvdWXC5exZPkLcG2dhxTfJxc=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
+    "JSON Array of Partitioned CRLs": [
+      ""
+    ],
     "Auditor": "QMSCERT",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",

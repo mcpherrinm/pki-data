@@ -905,8 +905,8 @@
         "India"
       ],
       "aggregated_counts": {
-        "trusted_roots": 1,
-        "partially_trusted_roots": 15,
+        "trusted_roots": 0,
+        "partially_trusted_roots": 16,
         "untrusted_roots": 0,
         "intermediates": 107
       },
