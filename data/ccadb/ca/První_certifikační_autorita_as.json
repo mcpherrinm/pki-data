@@ -720,14 +720,16 @@
     "CP Same as Parent": "false",
     "Certificate Policy (CP) URL": [
       "https://www.ica.cz/sites/default/files/docs/2026/04/cp_root_rsa_1v174_en.pdf",
-      "https://www.ica.cz/sites/default/files/docs/2026/09/cp_root_rsa_1v175_en.pdf"
+      "https://www.ica.cz/sites/default/files/docs/2026/09/cp_root_rsa_1v175_en.pdf",
+      "https://www.ica.cz/sites/default/files/docs/2026/12/cp_root_rsa_1v176_en.pdf"
     ],
-    "CP Effective Date": "2026.09.12",
+    "CP Effective Date": "2026.12.10",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
-      "https://www.ica.cz/sites/default/files/docs/2026/04/cps_rsa_1v75_en.pdf"
+      "https://www.ica.cz/sites/default/files/docs/2026/04/cps_rsa_1v75_en.pdf",
+      "https://www.ica.cz/sites/default/files/docs/2026/12/cps_rsa_1v76_en.pdf"
     ],
-    "CPS Effective Date": "2026.04.25",
+    "CPS Effective Date": "2026.12.10",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://test-evssl.ica.cz:444/test-EVSSL-valid-ica.html",
@@ -816,14 +818,16 @@
     "CP Same as Parent": "false",
     "Certificate Policy (CP) URL": [
       "https://www.ica.cz/sites/default/files/docs/2026/04/cp_root_ecc_1v054_en.pdf",
-      "https://www.ica.cz/sites/default/files/docs/2026/09/cp_root_ecc_1v055_en.pdf"
+      "https://www.ica.cz/sites/default/files/docs/2026/09/cp_root_ecc_1v055_en.pdf",
+      "https://www.ica.cz/sites/default/files/docs/2026/12/cp_root_ecc_1v056_en.pdf"
     ],
-    "CP Effective Date": "2026.09.12",
+    "CP Effective Date": "2026.12.10",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
-      "https://www.ica.cz/sites/default/files/docs/2026/04/cps_ecc_1v08.pdf"
+      "https://www.ica.cz/sites/default/files/docs/2026/04/cps_ecc_1v08.pdf",
+      "https://www.ica.cz/sites/default/files/docs/2026/12/cps_ecc_1v09_en.pdf"
     ],
-    "CPS Effective Date": "2026.04.14",
+    "CPS Effective Date": "2026.12.10",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
@@ -872,14 +876,16 @@
     "CP Same as Parent": "false",
     "Certificate Policy (CP) URL": [
       "https://www.ica.cz/sites/default/files/docs/2026/04/cp_root_rsa_1v174_en.pdf",
-      "https://www.ica.cz/sites/default/files/docs/2026/09/cp_root_rsa_1v175_en.pdf"
+      "https://www.ica.cz/sites/default/files/docs/2026/09/cp_root_rsa_1v175_en.pdf",
+      "https://www.ica.cz/sites/default/files/docs/2026/12/cp_root_rsa_1v176_en.pdf"
     ],
-    "CP Effective Date": "2026.09.12",
+    "CP Effective Date": "2026.12.10",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
-      "https://www.ica.cz/sites/default/files/docs/2026/04/cps_rsa_1v75_en.pdf"
+      "https://www.ica.cz/sites/default/files/docs/2026/04/cps_rsa_1v75_en.pdf",
+      "https://www.ica.cz/sites/default/files/docs/2026/12/cps_rsa_1v76_en.pdf"
     ],
-    "CPS Effective Date": "2026.04.25",
+    "CPS Effective Date": "2026.12.10",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
@@ -933,14 +939,16 @@
     "CP Same as Parent": "false",
     "Certificate Policy (CP) URL": [
       "https://www.ica.cz/sites/default/files/docs/2026/04/cp_root_rsa_tls_1v004_en.pdf",
-      "https://www.ica.cz/sites/default/files/docs/2026/09/cp_root_rsa_tls_1v005_en.pdf"
+      "https://www.ica.cz/sites/default/files/docs/2026/09/cp_root_rsa_tls_1v005_en.pdf",
+      "https://www.ica.cz/sites/default/files/docs/2026/12/cp_root_rsa_tls_1v006_en.pdf"
     ],
-    "CP Effective Date": "2026.09.12",
+    "CP Effective Date": "2026.12.10",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
-      "https://www.ica.cz/sites/default/files/docs/2026/04/cps_rsa_1v75_en.pdf"
+      "https://www.ica.cz/sites/default/files/docs/2026/04/cps_rsa_1v75_en.pdf",
+      "https://www.ica.cz/sites/default/files/docs/2026/12/cps_rsa_1v76_en.pdf"
     ],
-    "CPS Effective Date": "2026.04.25",
+    "CPS Effective Date": "2026.12.10",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://test-evssl.ica.cz:1446/test-EVSSL-valid-ica22.html",
