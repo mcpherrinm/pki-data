@@ -8120,7 +8120,10 @@
       "http://crl.e3s27.amazontrust.com/LxCDZ.crl",
       "http://crl.e3s27.amazontrust.com/LyVxT.crl",
       "http://crl.e3s27.amazontrust.com/KXTE6.crl",
-      "http://crl.e3s27.amazontrust.com/HCzUU.crl"
+      "http://crl.e3s27.amazontrust.com/HCzUU.crl",
+      "http://crl.e3s27.amazontrust.com/cbnBM.crl",
+      "http://crl.e3s27.amazontrust.com/9BpZ6.crl",
+      "http://crl.e3s27.amazontrust.com/EZovi.crl"
     ],
     "Auditor": "BDO International Limited",
     "Audits Same as Parent": "true",
@@ -11660,7 +11663,11 @@
       "http://crl.e3s26.amazontrust.com/IR5cY.crl",
       "http://crl.e3s26.amazontrust.com/pxElI.crl",
       "http://crl.e3s26.amazontrust.com/CIRoZ.crl",
-      "http://crl.e3s26.amazontrust.com/A1L2z.crl"
+      "http://crl.e3s26.amazontrust.com/A1L2z.crl",
+      "http://crl.e3s26.amazontrust.com/2EQRF.crl",
+      "http://crl.e3s26.amazontrust.com/IFKrG.crl",
+      "http://crl.e3s26.amazontrust.com/LU5qD.crl",
+      "http://crl.e3s26.amazontrust.com/E1cLX.crl"
     ],
     "Auditor": "BDO International Limited",
     "Audits Same as Parent": "true",

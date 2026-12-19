@@ -503,11 +503,11 @@
     "CA Document Repository": "https://www.cfca.com.cn/zhengshuzizhu/",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
-    "Certificate Practice Statement (CPS) URL": [
-      "https://www.cfca.com.cn/upload/resources/file/2023/10/17/1409.pdf"
-    ],
-    "CPS Effective Date": "2023.09.30",
     "CP/CPS Same as Parent": "false",
+    "Certificate Practice & Policy Statement": [
+      "https://www.cfca.com.cn/upload/resources/file/2026/12/16/Q26XORPKQQ3XKPPBEQ4DERNW.pdf"
+    ],
+    "CP/CPS Effective Date": "2026.12.16",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
