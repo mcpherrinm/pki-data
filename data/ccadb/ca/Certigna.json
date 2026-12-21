@@ -1097,13 +1097,11 @@
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
       "https://cps.certigna.com/DPCCertignaSMIMECA.pdf",
-      "https://cps.certigna.com/DPCCertignaTLSCA.pdf",
       "https://cps.certigna.com/DPCCertignaTLSCA.pdf"
     ],
     "CP/CPS Effective Date": "2026.12.15",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS URL": [
-      "https://cps.certigna.com/PCCertignaTLSCA.md",
       "https://cps.certigna.com/PCCertignaTLSCA.md"
     ],
     "MD/AsciiDoc CP/CPS Effective Date": "2026.12.15",
@@ -1522,13 +1520,11 @@
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
       "https://cps.certigna.com/DPCCertignaSMIMECA.pdf",
-      "https://cps.certigna.com/DPCCertignaTLSCA.pdf",
       "https://cps.certigna.com/DPCCertignaTLSCA.pdf"
     ],
     "CP/CPS Effective Date": "2026.12.15",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS URL": [
-      "https://cps.certigna.com/PCCertignaTLSCA.md",
       "https://cps.certigna.com/PCCertignaTLSCA.md"
     ],
     "MD/AsciiDoc CP/CPS Effective Date": "2026.12.15",
@@ -2001,13 +1997,11 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://cps.certigna.com/DPCCertignaTLSCA.pdf",
       "https://cps.certigna.com/DPCCertignaTLSCA.pdf"
     ],
     "CP/CPS Effective Date": "2026.12.15",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS URL": [
-      "https://cps.certigna.com/PCCertignaTLSCA.md",
       "https://cps.certigna.com/PCCertignaTLSCA.md"
     ],
     "MD/AsciiDoc CP/CPS Effective Date": "2026.12.15",
@@ -2295,13 +2289,11 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://cps.certigna.com/DPCCertignaTLSCA.pdf",
       "https://cps.certigna.com/DPCCertignaTLSCA.pdf"
     ],
     "CP/CPS Effective Date": "2026.12.15",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS URL": [
-      "https://cps.certigna.com/PCCertignaTLSCA.md",
       "https://cps.certigna.com/PCCertignaTLSCA.md"
     ],
     "MD/AsciiDoc CP/CPS Effective Date": "2026.12.15",
