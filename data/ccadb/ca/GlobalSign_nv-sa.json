@@ -27449,9 +27449,7 @@
     "Subject Key Identifier": "A6lLMzTmTIMfBRgIks3plti3YbI=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Document Signing",
-    "JSON Array of Partitioned CRLs": [
-      ""
-    ],
+    "Full CRL Issued By This CA": "http://crl.globalsign.com/gsgccr45aatlca20262h.crl",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
@@ -27552,9 +27550,7 @@
     "Subject Key Identifier": "ik9J2P745eaM0zwfhlqvUSNKp0I=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Document Signing",
-    "JSON Array of Partitioned CRLs": [
-      ""
-    ],
+    "Full CRL Issued By This CA": "http://crl.globalsign.com/gsgcce45aatlca2026.crl",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
