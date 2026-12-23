@@ -375,6 +375,7 @@
     "Subject Key Identifier": "5PHqPKZH35lG08JhTum03DeUHEg=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
+    "Full CRL Issued By This CA": "http://proxy.fineid.fi/crl/dvvaut6ec.crl",
     "JSON Array of Partitioned CRLs": [
       ""
     ],
@@ -416,6 +417,7 @@
     "Subject Key Identifier": "u+VOYcdDmQXRE3uEJQRmT0w/EpY=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
+    "Full CRL Issued By This CA": "http://proxy.fineid.fi/crl/dvvshaut4rc.crl",
     "JSON Array of Partitioned CRLs": [
       ""
     ],
@@ -555,6 +557,7 @@
     "Subject Key Identifier": "ItlMUa7g1yhjhbvOy3K2VfZ3c3I=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
+    "Full CRL Issued By This CA": "http://proxy.fineid.fi/crl/dvvshaut4ec.crl",
     "JSON Array of Partitioned CRLs": [
       ""
     ],
@@ -694,6 +697,7 @@
     "Subject Key Identifier": "IXdSvdWXC5exZPkLcG2dhxTfJxc=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
+    "Full CRL Issued By This CA": "http://proxy.fineid.fi/crl/dvvaut6rc.crl",
     "JSON Array of Partitioned CRLs": [
       ""
     ],
