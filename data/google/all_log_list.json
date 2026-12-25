@@ -832,8 +832,8 @@
           "monitoring_url": "https://monument2027h1.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -850,8 +850,8 @@
           "monitoring_url": "https://monument2027h2.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -868,8 +868,8 @@
           "monitoring_url": "https://monument2028h1.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -886,8 +886,8 @@
           "monitoring_url": "https://monument2028h2.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -904,8 +904,8 @@
           "monitoring_url": "https://statue2027h1.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -922,8 +922,8 @@
           "monitoring_url": "https://statue2027h2.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -940,8 +940,8 @@
           "monitoring_url": "https://statue2028h1.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -958,8 +958,8 @@
           "monitoring_url": "https://statue2028h2.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -1220,8 +1220,8 @@
           "monitoring_url": "https://mon.sycamore.ct.letsencrypt.org/2028h1/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -1238,8 +1238,8 @@
           "monitoring_url": "https://mon.sycamore.ct.letsencrypt.org/2028h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -1256,8 +1256,8 @@
           "monitoring_url": "https://mon.willow.ct.letsencrypt.org/2028h1/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -1274,8 +1274,8 @@
           "monitoring_url": "https://mon.willow.ct.letsencrypt.org/2028h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
