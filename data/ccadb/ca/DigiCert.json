@@ -44539,7 +44539,7 @@
     "Subject Key Identifier": "tXYMMBHOx5JCTUzHXCzIqQzoC2Q=",
     "Technically Constrained": "false",
     "Full CRL Issued By This CA": "http://crl.microsoft.com/pki/mscorp/crl/Microsoft%20RSA%20TLS%20CA%2001.crl",
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://bugzilla.mozilla.org/attachment.cgi?id=9464732",
     "Standard Audit Type": "WebTrust",
@@ -44598,7 +44598,7 @@
     "Subject Key Identifier": "/y9/4Qb0OPMt7SWNmML+DvZs/Po=",
     "Technically Constrained": "false",
     "Full CRL Issued By This CA": "http://crl.microsoft.com/pki/mscorp/crl/Microsoft%20RSA%20TLS%20CA%2002.crl",
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://bugzilla.mozilla.org/attachment.cgi?id=9464732",
     "Standard Audit Type": "WebTrust",
@@ -53594,7 +53594,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20TLS%20G1%20RSA%20CA%2001_Partition00100.crl",
       "http://crl2.microsoft.com/pkiops/crl/Microsoft%20TLS%20G1%20RSA%20CA%2001_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=28efc2e1-0a2a-48c8-9ec0-5343118da987",
     "Standard Audit Type": "WebTrust",
@@ -53645,7 +53645,7 @@
     "Subject Key Identifier": "tcJtcuOBR97A3aZx5FV3iKU13J8=",
     "Technically Constrained": "false",
     "Full CRL Issued By This CA": "http://www.microsoft.com/pkiops/crl/Microsoft%20TLS%20G1%20RSA%20CA%2004.crl",
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=28efc2e1-0a2a-48c8-9ec0-5343118da987",
     "Standard Audit Type": "WebTrust",
@@ -53897,7 +53897,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20TLS%20G1%20RSA%20CA%2003_Partition00100.crl",
       "http://crl2.microsoft.com/pkiops/crl/Microsoft%20TLS%20G1%20RSA%20CA%2003_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=28efc2e1-0a2a-48c8-9ec0-5343118da987",
     "Standard Audit Type": "WebTrust",
@@ -53948,7 +53948,7 @@
     "Subject Key Identifier": "WzgbfqwcxbM13E0aZhKzIV+lTMc=",
     "Technically Constrained": "false",
     "Full CRL Issued By This CA": "http://www.microsoft.com/pkiops/crl/Microsoft%20TLS%20G1%20ECC%20CA%2002.crl",
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=28efc2e1-0a2a-48c8-9ec0-5343118da987",
     "Standard Audit Type": "WebTrust",
@@ -54201,7 +54201,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20TLS%20G1%20ECC%20CA%2001_Partition00100.crl",
       "http://crl2.microsoft.com/pkiops/crl/Microsoft%20TLS%20G1%20ECC%20CA%2001_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=28efc2e1-0a2a-48c8-9ec0-5343118da987",
     "Standard Audit Type": "WebTrust",
@@ -54252,7 +54252,7 @@
     "Subject Key Identifier": "w9QGPNMaSBCQMjWGKNOUjHEq168=",
     "Technically Constrained": "false",
     "Full CRL Issued By This CA": "http://www.microsoft.com/pkiops/crl/Microsoft%20TLS%20G1%20RSA%20CA%2002.crl",
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=28efc2e1-0a2a-48c8-9ec0-5343118da987",
     "Standard Audit Type": "WebTrust",
@@ -55553,7 +55553,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20RSA%20TLS%20Issuing%20CA%2004_Partition00099.crl",
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20RSA%20TLS%20Issuing%20CA%2004_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f96cb60f-890f-4c85-a543-c8ddb3981e7f",
     "Standard Audit Type": "WebTrust",
@@ -55752,7 +55752,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20RSA%20TLS%20Issuing%20CA%2008_Partition00099.crl",
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20RSA%20TLS%20Issuing%20CA%2008_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f96cb60f-890f-4c85-a543-c8ddb3981e7f",
     "Standard Audit Type": "WebTrust",
@@ -55997,7 +55997,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20RSA%20TLS%20Issuing%20CA%2007_Partition00099.crl",
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20RSA%20TLS%20Issuing%20CA%2007_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f96cb60f-890f-4c85-a543-c8ddb3981e7f",
     "Standard Audit Type": "WebTrust",
@@ -56150,7 +56150,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20ECC%20TLS%20Issuing%20CA%2004_Partition00099.crl",
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20ECC%20TLS%20Issuing%20CA%2004_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f96cb60f-890f-4c85-a543-c8ddb3981e7f",
     "Standard Audit Type": "WebTrust",
@@ -56303,7 +56303,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20ECC%20TLS%20Issuing%20CA%2008_Partition00099.crl",
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20ECC%20TLS%20Issuing%20CA%2008_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f96cb60f-890f-4c85-a543-c8ddb3981e7f",
     "Standard Audit Type": "WebTrust",
@@ -56456,7 +56456,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20RSA%20TLS%20Issuing%20CA%2003_Partition00099.crl",
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20RSA%20TLS%20Issuing%20CA%2003_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f96cb60f-890f-4c85-a543-c8ddb3981e7f",
     "Standard Audit Type": "WebTrust",
@@ -56654,7 +56654,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20ECC%20TLS%20Issuing%20CA%2003_Partition00099.crl",
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20ECC%20TLS%20Issuing%20CA%2003_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f96cb60f-890f-4c85-a543-c8ddb3981e7f",
     "Standard Audit Type": "WebTrust",
@@ -56807,7 +56807,7 @@
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20ECC%20TLS%20Issuing%20CA%2007_Partition00099.crl",
       "http://www.microsoft.com/pkiops/crl/Microsoft%20Azure%20ECC%20TLS%20Issuing%20CA%2007_Partition00100.crl"
     ],
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f96cb60f-890f-4c85-a543-c8ddb3981e7f",
     "Standard Audit Type": "WebTrust",
@@ -68248,7 +68248,7 @@
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
     "Full CRL Issued By This CA": "http://www.microsoft.com/pkiops/crl/microsoft%20tls%20ecc%20root%20g2.crl",
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f96cb60f-890f-4c85-a543-c8ddb3981e7f",
     "Standard Audit Type": "WebTrust",
@@ -68308,7 +68308,7 @@
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
     "Full CRL Issued By This CA": "http://www.microsoft.com/pkiops/crl/microsoft%20tls%20rsa%20root%20g2.crl",
-    "Auditor": "Deloitte",
+    "Auditor": "Deloitte LLP",
     "Audits Same as Parent": "false",
     "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f96cb60f-890f-4c85-a543-c8ddb3981e7f",
     "Standard Audit Type": "WebTrust",
@@ -78999,6 +78999,7 @@
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-38.crl",
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-39.crl",
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-4.crl",
+      "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-40.crl",
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-5.crl",
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-6.crl",
       "http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-7.crl",
@@ -79036,6 +79037,7 @@
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-38.crl",
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-39.crl",
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-4.crl",
+      "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-40.crl",
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-5.crl",
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-6.crl",
       "http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-7.crl",
@@ -83111,9 +83113,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://quovadis-root-ca-3.chain-demos.digicert.com",
     "Test Website URL - Expired": "https://quovadis-root-ca-3-expired.chain-demos.digicert.com",
@@ -83216,9 +83218,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://quovadis-root-ca-2.chain-demos.digicert.com",
     "Test Website URL - Expired": "https://quovadis-root-ca-2-expired.chain-demos.digicert.com",
@@ -94843,9 +94845,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://quovadis-root-ca-3-g3.chain-demos.digicert.com",
     "Test Website URL - Expired": "https://quovadis-root-ca-3-g3-expired.chain-demos.digicert.com",
@@ -94913,9 +94915,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://quovadis-root-ca-1-g3.chain-demos.digicert.com",
     "Test Website URL - Expired": "https://quovadis-root-ca-1-g3-expired.chain-demos.digicert.com",
@@ -94983,9 +94985,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://quovadis-root-ca-2-g3.chain-demos.digicert.com",
     "Test Website URL - Expired": "https://quovadis-root-ca-2-g3-expired.chain-demos.digicert.com",
@@ -95865,9 +95867,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -95932,9 +95934,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://quovadis-tls-ecc-p384-root-g4.chain-demos.digicert.com",
     "Test Website URL - Expired": "https://quovadis-tls-ecc-p384-root-g4-expired.chain-demos.digicert.com",
@@ -96003,9 +96005,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -96070,9 +96072,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -96137,9 +96139,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -96204,9 +96206,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",
@@ -96271,9 +96273,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "Test Website URL - Valid": "https://quovadis-tls-rsa4096-root-g4.chain-demos.digicert.com",
     "Test Website URL - Expired": "https://quovadis-tls-rsa4096-root-g4-expired.chain-demos.digicert.com",
@@ -96342,9 +96344,9 @@
     "CPS Same as Parent": "false",
     "CP/CPS Same as Parent": "false",
     "Certificate Practice & Policy Statement": [
-      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-11.pdf"
+      "https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-europe-cpcps-v6-12.pdf"
     ],
-    "CP/CPS Effective Date": "2026.10.14",
+    "CP/CPS Effective Date": "2026.12.19",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
     "TLS EV Capable": "False",

@@ -150,25 +150,25 @@
     "Subject Key Identifier": "PLacOFrstdQiC0C+Yw8IiyjuDBk=",
     "Technically Constrained": "false",
     "Full CRL Issued By This CA": "https://www.trustfactory.net/crl/tf-client-issuing.crl",
-    "Auditor": "KPMG",
+    "Auditor": "KPMG, Inc.",
     "Audits Same as Parent": "false",
-    "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=a1f470ce-a796-4579-8b54-23fef14a2935",
+    "Standard Audit URL": "https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=41cd9e48-8f0d-4fca-9d7f-8c03377365f4",
     "Standard Audit Type": "WebTrust",
-    "Standard Audit Statement Date": "2025.12.04",
-    "Standard Audit Period Start Date": "2024.10.08",
-    "Standard Audit Period End Date": "2025.10.07",
+    "Standard Audit Statement Date": "2026.12.07",
+    "Standard Audit Period Start Date": "2025.10.08",
+    "Standard Audit Period End Date": "2026.10.07",
     "Policy Documentation": "https://www.trustfactory.net/repository/trustfactory_pki_hierarchy_v1.0.pdf, https://www.trustfactory.net/repository/trustfactory_oid_control_v1.2.pdf",
     "CA Document Repository": "https://www.trustfactory.net/repository/",
     "CP Same as Parent": "false",
     "Certificate Policy (CP) URL": [
-      "https://www.trustfactory.net/repository/trustfactory_cp_v1.12.pdf"
+      "https://www.trustfactory.net/repository/trustfactory_cp_v1.14.pdf"
     ],
-    "CP Effective Date": "2025.08.28",
+    "CP Effective Date": "2026.07.31",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
-      "https://www.trustfactory.net/repository/trustfactory_client_root_ca_cps_v1.11.pdf"
+      "https://www.trustfactory.net/repository/trustfactory_client_root_ca_cps_v1.12.pdf"
     ],
-    "CPS Effective Date": "2025.08.28",
+    "CPS Effective Date": "2026.07.31",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
