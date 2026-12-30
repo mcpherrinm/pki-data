@@ -27,9 +27,11 @@
     "CP Same as Parent": "true",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
+      "https://ecac.pki.gov.pk/repository/cps/ECAC%20CPS%20Code%20Signing%20CA%20v2.7.pdf",
+      "https://ecac.pki.gov.pk/repository/cps/ECAC%20CPS%20Code%20Signing%20CA%20v2.7.pdf",
       "https://ecac.pki.gov.pk/repository/cps/ECAC_CPS_Code_Signing_CA_v2.6.pdf"
     ],
-    "CPS Effective Date": "2026.08.17",
+    "CPS Effective Date": "2026.12.18",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
@@ -50,7 +52,7 @@
     "Microsoft Status": "Not Trusted",
     "Mozilla Status": "Not Trusted",
     "Status of Root Cert": "Apple: Not Included; Google Chrome: Not Included; Microsoft: Not Included; Mozilla: Not Included",
-    "Revocation Status": "Not Revoked",
+    "Revocation Status": "Revoked",
     "SHA-256 Fingerprint": "0AD4CDD66EB6F0377A004CA6B71181064116B4076D9C0AD369C22F64F72F7EB9",
     "Parent SHA-256 Fingerprint": "2D91AC5C7D799A7F45EB926AA3EAE98014E00FC2EE10264FFE34FE5E56855C08",
     "Valid From (GMT)": "2025.01.09",
@@ -81,7 +83,7 @@
     "Microsoft Status": "Not Trusted",
     "Mozilla Status": "Not Trusted",
     "Status of Root Cert": "Apple: Not Included; Google Chrome: Not Included; Microsoft: Not Included; Mozilla: Not Included",
-    "Revocation Status": "Not Revoked",
+    "Revocation Status": "Revoked",
     "SHA-256 Fingerprint": "0DE235DA20A086CFADC331A299D550FB2FBD2DE5EF1E37EA663713DD695C80C0",
     "Parent SHA-256 Fingerprint": "1601DC334704BD853062D6DEBFEECAB38D496F515E186DA56175D9CA6F27256C",
     "Valid From (GMT)": "2025.01.09",
@@ -128,9 +130,11 @@
     "CP Same as Parent": "true",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
+      "https://ecac.pki.gov.pk/repository/cps/ECAC%20CPS%20SMIME%20CA%20v2.6.pdf",
+      "https://ecac.pki.gov.pk/repository/cps/ECAC%20CPS%20SMIME%20CA%20v2.6.pdf",
       "https://ecac.pki.gov.pk/repository/cps/ECAC_CPS_SMIME_CA_v2.5.pdf"
     ],
-    "CPS Effective Date": "2026.08.17",
+    "CPS Effective Date": "2026.12.18",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
@@ -167,10 +171,12 @@
     "CP Same as Parent": "true",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
+      "https://ecac.pki.gov.pk/repository/cps/ECAC%20CPS%20TLS%20CA%20v2.7.pdf",
+      "https://ecac.pki.gov.pk/repository/cps/ECAC%20CPS%20TLS%20CA%20v2.7.pdf",
       "https://ecac.pki.gov.pk/repository/cps/ECAC_CPS_TLS_CA_v2.3.pdf",
       "https://ecac.pki.gov.pk/repository/cps/ECAC_CPS_TLS_CA_v2.6.pdf"
     ],
-    "CPS Effective Date": "2026.08.17",
+    "CPS Effective Date": "2026.12.18",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",
@@ -207,9 +213,11 @@
     "CP Same as Parent": "true",
     "CPS Same as Parent": "false",
     "Certificate Practice Statement (CPS) URL": [
+      "https://ecac.pki.gov.pk/repository/cps/ECAC%20CPS%20Timestamping%20CA%20v2.6.pdf",
+      "https://ecac.pki.gov.pk/repository/cps/ECAC%20CPS%20Timestamping%20CA%20v2.6.pdf",
       "https://ecac.pki.gov.pk/repository/cps/ECAC_CPS_Timestamping_CA_v2.5.pdf"
     ],
-    "CPS Effective Date": "2026.08.17",
+    "CPS Effective Date": "2026.12.18",
     "CP/CPS Same as Parent": "false",
     "MD/AsciiDoc CP/CPS Same as Parent": "false",
     "TLS Capable": "False",

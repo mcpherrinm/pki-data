@@ -473,9 +473,7 @@
     "Subject Key Identifier": "V9xosKXYnnpPQ1XXDtNB/iagw6M=",
     "Technically Constrained": "false",
     "Derived Trust Bits": "Server Authentication",
-    "JSON Array of Partitioned CRLs": [
-      ""
-    ],
+    "Full CRL Issued By This CA": "http://wtca-crl.itrus.com.cn/public/itruscrl?CA=290F2FE35D5A134430D30066836E0CE7954A5C19",
     "Audits Same as Parent": "true",
     "CP Same as Parent": "false",
     "CPS Same as Parent": "false",
