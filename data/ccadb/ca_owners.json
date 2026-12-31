@@ -2278,8 +2278,8 @@
       ],
       "aggregated_counts": {
         "trusted_roots": 0,
-        "partially_trusted_roots": 4,
-        "untrusted_roots": 4,
+        "partially_trusted_roots": 3,
+        "untrusted_roots": 5,
         "intermediates": 82
       },
       "output_filename": "SwissSign_AG.json"
