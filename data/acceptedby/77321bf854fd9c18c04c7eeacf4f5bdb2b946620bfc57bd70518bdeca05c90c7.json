@@ -1,18 +1,14 @@
 {
   "logs": [
-    "coachandhorses2026h2.staging.certificate.transparency.goog",
     "coachandhorses2027h1.staging.certificate.transparency.goog",
     "coachandhorses2027h2.staging.certificate.transparency.goog",
-    "ct.googleapis.com/logs/eu1/solera2026h2",
     "ct.googleapis.com/logs/eu1/solera2027h1",
     "log.twig.ct.letsencrypt.org/2027h1",
     "log.twig.ct.letsencrypt.org/2027h2",
     "log.twig.ct.letsencrypt.org/2028h1",
     "log.twig.ct.letsencrypt.org/2028h2",
-    "sphinx.ct.digicert.com/2026h2",
     "sphinx.ct.digicert.com/2027h1",
     "sphinx.ct.digicert.com/2027h2",
-    "wyvern.ct.digicert.com/2026h2",
     "wyvern.ct.digicert.com/2027h1",
     "wyvern.ct.digicert.com/2027h2"
   ]
